@@ -1,0 +1,22 @@
+# Java / Maven
+/target/
+*.class
+
+# Thiết lập máy cá nhân
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Sao lưu và nhật ký cục bộ
+/backups/
+/BlueMoonBackups/
+*.log
+*.dump
+*-before-upgrade-*.sql
+/db/bluemoon_demo.sql
+/db/demo_full_local.sql
