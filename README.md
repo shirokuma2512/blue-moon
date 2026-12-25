@@ -1,4 +1,4 @@
-# Cài đặt BlueMoon từ đầu trên Windows
+# Cài đặt BlueMoon
 
 Cần **JDK 17 trở lên**, **Maven 3.9 trở lên** và **MySQL Server** đang chạy ở `localhost:3306`. Hướng dẫn dưới đây dùng MySQL Workbench để nạp SQL.
 
